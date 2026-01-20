@@ -9,6 +9,7 @@ import beansInitialize.Demo;
 public class DemoDriver {
 
 	public static void main(String[] args) {
+		
 		ApplicationContext context = new ClassPathXmlApplicationContext("config.xml");
 		Demo demo = context.getBean(Demo.class);
 		demo.m1();
